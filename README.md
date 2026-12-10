@@ -18,7 +18,6 @@ The ISO Github Assessment utility is designed to assist Information Security Off
 <li>Veracode PowerShell bootstrap - SHA256:10BC386E11E0C1F25FAA9B34793DAF5202EF270B7D1A4C06FE71A274E65F6DCD</li>
 <li>Veracode SCA API token</li>
 <li>Veracode HMAC API Credential</li>
-<li>An existing SBOM file in a supported JSON format: CycloneDX 1.2–1.5 / SPDX 2.2–2.3</li>
 
 <h2>Additional runtimes and package managers</h2>
 Full SCA may require repository-specific software. Examples include Python/pip, Node.js/npm, Yarn, pnpm, Java JDK/Maven/Gradle, .NET SDK, Go, Rust/Cargo, PHP/Composer and Ruby/Bundler. The Scan Readiness tab identifies relevant tools and available version guidance.
@@ -28,7 +27,7 @@ Do not install every listed tool automatically. Install only approved, compatibl
 Do not execute a bootstrap until its SHA-256 hash has been validated against an independently obtained - </br>
 In Windows PowerShell, replace the example path with the actual bootstrap path inside the Check_BootStrap_Version.ps1 and execute the script. <br/>
 <h2>Getting started</h2>
-1. Obtain the approved utility, Git for Windows, and SCA API token.</br>
+1. Obtain the approved utility, Git for Windows, SCA API token, and HMAC API Credential.</br>
 2. Verify the integrity of the bootstrap before execution.</br>
 3. Launch the utility from Windows Command Prompt:</br>
    <pre>     powershell.exe -NoProfile -Command "Unblock-File -LiteralPath '.\ISO-Software-Assessment-v2.38.3.ps1'" <br/>
