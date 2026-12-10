@@ -34,6 +34,6 @@ Write-Host 'Bootstrap SHA-256 matches the supplied reference.'
 <h2>Getting started</h2>
 1. Obtain the approved utility, Git for Windows, and SCA API token.</br>
 2. Verify the integrity of the bootstrap before execution.</br>
-3.Launch the utility from Windows Command Prompt:</br>
+3. Launch the utility from Windows Command Prompt:</br>
    <pre>     powershell.exe -NoProfile -Command "Unblock-File -LiteralPath '.\ISO-Software-Assessment-v2.35.8.ps1'" <br/>
      powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\ISO-Software-Assessment-v2.35.8.ps1"</pre>
