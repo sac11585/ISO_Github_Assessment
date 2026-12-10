@@ -18,7 +18,7 @@ The ISO Github Assessment utility is designed to assist Information Security Off
 
 <h2>Additional runtimes and package managers</h2>
 Full SCA may require repository-specific software. Examples include Python/pip, Node.js/npm, Yarn, pnpm, Java JDK/Maven/Gradle, .NET SDK, Go, Rust/Cargo, PHP/Composer and Ruby/Bundler. The Scan Readiness tab identifies relevant tools and available version guidance.
-Do not install every listed tool automatically. Install only approved, compatible software necessary to satisfy prerequisites or address demonstrated dependency collection gaps. Quick SCA generally does not require native build toolchains for supported dependency evidence.
+Do not install every listed tool automatically. Install only approved, compatible software necessary to satisfy prerequisites or address demonstrated dependency collection gaps. <br/><br/>Quick SCA generally does not require native build toolchains for supported dependency evidence.
 
 <h2>Veracode bootstrap integrity verification</h2>
 Do not execute a bootstrap until its SHA-256 hash has been validated against an independently obtained - </br>
