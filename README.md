@@ -18,6 +18,7 @@ The ISO Github Assessment utility is designed to assist Information Security Off
 <li>Veracode PowerShell bootstrap - SHA256:10BC386E11E0C1F25FAA9B34793DAF5202EF270B7D1A4C06FE71A274E65F6DCD</li>
 <li>Veracode SCA API token</li>
 <li>Veracode HMAC API Credential</li>
+<li>An existing SBOM file in a supported JSON format: CycloneDX 1.2–1.5 / SPDX 2.2–2.3</li>
 
 <h2>Additional runtimes and package managers</h2>
 Full SCA may require repository-specific software. Examples include Python/pip, Node.js/npm, Yarn, pnpm, Java JDK/Maven/Gradle, .NET SDK, Go, Rust/Cargo, PHP/Composer and Ruby/Bundler. The Scan Readiness tab identifies relevant tools and available version guidance.
