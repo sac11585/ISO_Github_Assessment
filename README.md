@@ -4,7 +4,7 @@ The ISO Github Assessment utility is designed to assist Information Security Off
 <h2>Key features</h2>
 <li>GitHub repository discovery using HTTPS, with optional branch, tag or commit selection.</li>
 <li>Repository-specific runtime and package manager recommendations.</li>
-<li>Quick SCA and Full SCA using an authorized Veracode PowerShell bootstrap.</li>
+<li>Quick SCA (default) and Full SCA using an authorized Veracode PowerShell bootstrap.</li>
 <li>Installed software version-check authorization and mandatory Full SCA user acknowledgment.</li>
 <li>Vulnerability, licensing and dependency collection evidence review.</li>
 <li>Save and restore Veracode configuration.</li>
