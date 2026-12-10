@@ -21,8 +21,16 @@ Full SCA may require repository-specific software. Examples include Python/pip, 
 Do not install every listed tool automatically. Install only approved, compatible software necessary to satisfy prerequisites or address demonstrated dependency collection gaps. Quick SCA generally does not require native build toolchains for supported dependency evidence.
 
 <h2>Veracode bootstrap integrity verification</h2>
-Do not execute a bootstrap until its SHA-256 hash has been validated against an independently obtained - </br>10BC386E11E0C1F25FAA9B34793DAF5202EF270B7D1A4C06FE71A274E65F6DCD
-
+Do not execute a bootstrap until its SHA-256 hash has been validated against an independently obtained - </br><b></b>10BC386E11E0C1F25FAA9B34793DAF5202EF270B7D1A4C06FE71A274E65F6DCD</b></br></br>
+In Windows PowerShell, replace the example path with the actual bootstrap path: <br/>
+<pre>
+$bootstrap = 'C:\ApprovedTools\Veracode\ci.ps1'<br/>
+$expected = '10BC386E11E0C1F25FAA9B34793DAF5202EF270B7D1A4C06FE71A274E65F6DCD'<br/>
+if ($actual -ne $expected) {
+    throw 'Bootstrap SHA-256 mismatch. Do not use this file.'
+}
+Write-Host 'Bootstrap SHA-256 matches the supplied reference.'
+</pre>
 <h2>Getting started</h2>
 1. Obtain the approved utility, Git for Windows, and SCA API token.</br>
 2. Verify the integrity and provenance of the utility and bootstrap before execution.</br>
