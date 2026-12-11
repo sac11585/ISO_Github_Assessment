@@ -30,5 +30,5 @@ In Windows PowerShell, replace the example path with the actual bootstrap path i
 1. Obtain the approved utility, Git for Windows, SCA API token, and HMAC API Credential.</br>
 2. Verify the integrity of the bootstrap before execution.</br>
 3. Launch the utility from Windows Command Prompt:</br>
-   <pre>     powershell.exe -NoProfile -Command "Unblock-File -LiteralPath '.\ISO-Software-Assessment-v2.38.6.ps1'" <br/>
-     powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\ISO-Software-Assessment-v2.38.6.ps1"</pre>
+   <pre>     powershell.exe -NoProfile -Command "Unblock-File -LiteralPath '.\ISO-Software-Assessment-v2.38.9.ps1'" <br/>
+     powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File ".\ISO-Software-Assessment-v2.38.9.ps1"</pre>
