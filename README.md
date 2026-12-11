@@ -5,7 +5,7 @@ The ISO Github Assessment utility is designed to assist Information Security Off
 <li>GitHub repository discovery using HTTPS, with optional branch, tag or commit selection.</li>
 <li>Repository-specific runtime and package manager recommendations.</li>
 <li>Quick SCA (default) and Full SCA using an authorized Veracode PowerShell bootstrap.</li>
-<li>SBOM SCA - Vulnerability assessment of existing CycloneDX (versions 1.2 to 1.5) or SPDX (versions 2.2 and 2.3) JSON SBOM files using Veracode REST API, without cloning repositories or execting third-party software.</li>
+<li>SBOM SCA - Vulnerability assessment of existing CycloneDX (versions 1.2 to 1.5) or SPDX (versions 2.2 and 2.3) JSON SBOM files using <a href='https://docs.veracode.com/r/sbom_scan_api?utm_source=chatgpt.com#supported-formats'>Veracode REST API</a>, without cloning repositories or execting third-party software.</li>
 <li>Actionable recommendations for obtaining a better-quality SBOM, including ecosystem-specific SBOM generation tools and the ability to copy recommendations for sharing with software providers.</li>
 <li>Installed software version-check authorization and mandatory Full SCA user acknowledgment.</li>
 <li>Vulnerability, licensing and dependency collection evidence review.</li>
