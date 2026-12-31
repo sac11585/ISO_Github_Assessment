@@ -1,16 +1,18 @@
 # ISO_Github_Assessment
-The ISO Github Assessment utility is designed to assist Information Security Office (ISO) personnel in evaluating third-party software hosted in GitHub repositories using Veracode Agent-Based Software Composition Analysis (SCA). The utility provides a consistent assessment workflow for identifying software dependencies, known vulnerabilities, licensing considerations, runtime requirements and dependency collection limitations. It supports third-party risk management and software security assessments.
+The  utility is designed to assist Information Security Office (ISO) personnel in evaluating third-party open-source and closed-source software using Veracode Software Composition Analysis (SCA). The utility provides a consistent assessment workflow for identifying software dependencies, known vulnerabilities, licensing considerations, runtime requirements, SBOM quality and dependency collection limitations. It supports departmental third-party risk management (TPRM) and software security assessments.
 
 <h2>Key features</h2>
-<li>GitHub repository discovery using HTTPS, with optional branch, tag or commit selection.</li>
-<li>Repository-specific runtime and package manager recommendations.</li>
-<li>Quick SCA (default) and Full SCA using an authorized Veracode PowerShell bootstrap.</li>
-<li>SBOM SCA - Vulnerability assessment of existing CycloneDX (versions 1.2 to 1.5) or SPDX (versions 2.2 and 2.3) JSON SBOM files using <a href='https://docs.veracode.com/r/sbom_scan_api?utm_source=chatgpt.com#supported-formats'>Veracode REST API</a>, without cloning repositories or execting third-party software.</li>
-<li>Actionable recommendations for obtaining a better-quality SBOM, including ecosystem-specific SBOM generation tools and the ability to copy recommendations for sharing with software providers.</li>
-<li>Installed software version-check authorization and mandatory Full SCA user acknowledgment.</li>
-<li>Vulnerability, licensing and dependency collection evidence review.</li>
-<li>Save and restore Veracode configuration, including SCA agent tokens and HMAC API credentials.</li>
-<li>Diagnostic logs and HTML assessment report export.</li>
+<li>GitHub Repository Discovery – Repository discovery using HTTPS, with optional branch, tag or commit selection.</li>
+<li>Scan Readiness – Repository-specific runtime, package manager and installed software version recommendations.</li>
+<li>Repository SCA (Quick Scan) – Default repository assessment method with reduced analysis depth.</li>
+<li>Repository SCA (Full Scan) – Deeper repository analysis that may require dependency installation and execution of build instructions.</li>
+<li>SBOM SCA (REST API) – Vulnerability assessment of existing SBOM files using the Veracode REST API.</li>
+<li>SBOM SCA (Quick Scan) – Vulnerability and license risk assessment of supplied SBOM files using the Veracode SCA agent, without cloning the source repository or building the third-party software.</li>
+<li>SBOM Format Support – Supports CycloneDX (versions 1.2 through 1.5) and SPDX (versions 2.2 and 2.3) JSON files for submission. Actual scan coverage depends on SBOM quality and Veracode compatibility.</li>
+<li>SBOM Quality Assessment – Evaluates component names, versions, package URLs, license metadata, dependency relationships and available provenance information. Provides actionable recommendations, including ecosystem-specific SBOM generation tools and the ability to copy recommendations for sharing with software providers.</li>
+<li>Assessment Results and Evidence Review – Provides vulnerability findings, licensing information where supported, outdated libraries, dependency collection evidence, scan warnings and assessment limitations.</li>
+<li>Configuration Management – Allows saving and restoring Veracode configuration, including SCA agent tokens and HMAC API credentials. Saved credentials are stored in plaintext and must be appropriately protected.</li>
+<li>Reporting and Diagnostics – Supports diagnostic logging and HTML assessment report export for documentation and incorporation into the departmental TPRM process.</li>
 
 <h2>System requirements</h2>
 <li>Windows environment supporting Windows PowerShell 5.1 and Windows Forms</li>
